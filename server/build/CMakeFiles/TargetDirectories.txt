@@ -1,0 +1,3 @@
+C:/Users/user/Desktop/vet-future-client-lab6/server/build/CMakeFiles/vet_server.dir
+C:/Users/user/Desktop/vet-future-client-lab6/server/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/user/Desktop/vet-future-client-lab6/server/build/CMakeFiles/ZERO_CHECK.dir
